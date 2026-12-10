@@ -343,29 +343,28 @@ MonoBehaviour:
   walkFrames:
   - {fileID: 21300000, guid: 70820e771581e9a4293cf794e71550a4, type: 3}
   - {fileID: 21300000, guid: 8d49fe018b41619419edf91fc25fd10e, type: 3}
+  - {fileID: 21300000, guid: 26f9b359692c9c045b40d237cdd8b90f, type: 3}
   attack1Frames:
   - {fileID: 21300000, guid: 0407d00ebe3e43baa881974acc52d9f4, type: 3}
   - {fileID: 21300000, guid: 0407d00ebe3e43baa881974acc52d9f4, type: 3}
-  - {fileID: 21300000, guid: 0407d00ebe3e43baa881974acc52d9f4, type: 3}
-  - {fileID: 21300000, guid: 0407d00ebe3e43baa881974acc52d9f4, type: 3}
   - {fileID: 21300000, guid: 3e2a0a1b9f0946bf866c4ca72432f6b7, type: 3}
-  - {fileID: 21300000, guid: 3e2a0a1b9f0946bf866c4ca72432f6b7, type: 3}
+  - {fileID: 21300000, guid: 0587ac4703ee24d48b331a7af6311681, type: 3}
+  - {fileID: 21300000, guid: f93f3bf8e8b9f8e45b4eabc911d4768a, type: 3}
+  - {fileID: 21300000, guid: 5aa309950b4aa564dbace1a3bae7da9d, type: 3}
   attack2Frames:
   - {fileID: 21300000, guid: 56e0ca3da8f044d18d4d1e87ee3ff388, type: 3}
   - {fileID: 21300000, guid: d4b5b1be4b2f4945bed29169a1da97ce, type: 3}
-  - {fileID: 21300000, guid: 56e0ca3da8f044d18d4d1e87ee3ff388, type: 3}
-  - {fileID: 21300000, guid: d4b5b1be4b2f4945bed29169a1da97ce, type: 3}
-  - {fileID: 21300000, guid: 56e0ca3da8f044d18d4d1e87ee3ff388, type: 3}
-  - {fileID: 21300000, guid: d4b5b1be4b2f4945bed29169a1da97ce, type: 3}
-  - {fileID: 21300000, guid: 56e0ca3da8f044d18d4d1e87ee3ff388, type: 3}
-  - {fileID: 21300000, guid: d4b5b1be4b2f4945bed29169a1da97ce, type: 3}
-  - {fileID: 21300000, guid: 56e0ca3da8f044d18d4d1e87ee3ff388, type: 3}
-  - {fileID: 21300000, guid: d4b5b1be4b2f4945bed29169a1da97ce, type: 3}
+  - {fileID: 21300000, guid: a80ba06a8f13ac7459f42a59a38c98c3, type: 3}
   hitFrames:
   - {fileID: 21300000, guid: 8b675f076ab9e1446925d48fe3c7f467, type: 3}
   - {fileID: 21300000, guid: 8b675f076ab9e1446925d48fe3c7f467, type: 3}
+  - {fileID: 21300000, guid: 0631619dfa4ff3844b4b568ca18e4dee, type: 3}
+  - {fileID: 21300000, guid: d100162357bf9154288726098cbda9bf, type: 3}
   deathFrames:
   - {fileID: 21300000, guid: 53512576c609c6c44b228067db1d37ae, type: 3}
+  - {fileID: 21300000, guid: 6f15858fbb0c818439f2fff4f57fa5a9, type: 3}
+  - {fileID: 21300000, guid: ae9faf80028eaf84e8ae6dbfc668acb6, type: 3}
+  - {fileID: 21300000, guid: 90e0be7ef8316764db263164de5ffadf, type: 3}
   reverseWalkFrameOrder: 1
   idleFrameTimes: []
   walkFrameTimes: []

@@ -171,13 +171,14 @@ MonoBehaviour:
   - {fileID: 21300000, guid: e4456af0740e17545b0a83fdfc813c2a, type: 3}
   walkFrames:
   - {fileID: 21300000, guid: 16f3c00d93a3c944e952fc5b7871ba2b, type: 3}
+  - {fileID: 21300000, guid: 93b3d87377330cf4f8597cb0c21c475e, type: 3}
   attackFrames:
   - {fileID: 21300000, guid: bbfa598819ea4e10941cd0ccd8d046d7, type: 3}
   - {fileID: 21300000, guid: bbfa598819ea4e10941cd0ccd8d046d7, type: 3}
   - {fileID: 21300000, guid: bbfa598819ea4e10941cd0ccd8d046d7, type: 3}
   hitFrames:
-  - {fileID: 21300000, guid: 093842fbdbb744a68cd3b599aec1d46d, type: 3}
-  - {fileID: 21300000, guid: 093842fbdbb744a68cd3b599aec1d46d, type: 3}
+  - {fileID: 21300000, guid: cbf32703074515940994b211064bade2, type: 3}
+  - {fileID: 21300000, guid: 37587b710daf4084b83c2387118cc354, type: 3}
   deathFrames:
   - {fileID: 21300000, guid: fe57be3755c24f629687185316dfbb9c, type: 3}
   idleFrameTimes:

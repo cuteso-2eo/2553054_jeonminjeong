@@ -170,6 +170,8 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 2c534a9641cffc948b7f36d55d0dd729, type: 3}
   - {fileID: 21300000, guid: 5ec38513cbdc84246b4c7733dd36cc6d, type: 3}
   - {fileID: 21300000, guid: 77c844da6607d684b9cea83b1775cd21, type: 3}
+  - {fileID: 21300000, guid: fcc3698c5860e1840be990d427b72edf, type: 3}
+  - {fileID: 21300000, guid: 86686406385a0734296f7b5aeccf72d7, type: 3}
   projectileFrames:
   - {fileID: 21300000, guid: c019f4cb862084842b4bc8e44945d21e, type: 3}
   - {fileID: 21300000, guid: c019f4cb862084842b4bc8e44945d21e, type: 3}
