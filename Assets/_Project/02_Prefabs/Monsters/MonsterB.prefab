@@ -355,6 +355,12 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 56e0ca3da8f044d18d4d1e87ee3ff388, type: 3}
   - {fileID: 21300000, guid: d4b5b1be4b2f4945bed29169a1da97ce, type: 3}
   - {fileID: 21300000, guid: a80ba06a8f13ac7459f42a59a38c98c3, type: 3}
+  - {fileID: 21300000, guid: 56e0ca3da8f044d18d4d1e87ee3ff388, type: 3}
+  - {fileID: 21300000, guid: d4b5b1be4b2f4945bed29169a1da97ce, type: 3}
+  - {fileID: 21300000, guid: a80ba06a8f13ac7459f42a59a38c98c3, type: 3}
+  - {fileID: 21300000, guid: 56e0ca3da8f044d18d4d1e87ee3ff388, type: 3}
+  - {fileID: 21300000, guid: d4b5b1be4b2f4945bed29169a1da97ce, type: 3}
+  - {fileID: 21300000, guid: a80ba06a8f13ac7459f42a59a38c98c3, type: 3}
   hitFrames:
   - {fileID: 21300000, guid: 8b675f076ab9e1446925d48fe3c7f467, type: 3}
   - {fileID: 21300000, guid: 8b675f076ab9e1446925d48fe3c7f467, type: 3}
